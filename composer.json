@@ -1,6 +1,6 @@
 {
   "name": "liberusoftware/module-genealogy-import-export",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "liberu-module",
   "description": "Liberu genealogy-import-export module.",
   "license": "MIT",
@@ -11,6 +11,7 @@
     "liberusoftware/audit": "^1.0",
     "liberusoftware/module-genealogy-core": "^1.0",
     "liberusoftware/module-genealogy-people": "^1.0",
+    "liberusoftware/module-genealogy-places": "^1.0",
     "liberusoftware/module-genealogy-relationships": "^1.0"
   },
   "autoload": {
